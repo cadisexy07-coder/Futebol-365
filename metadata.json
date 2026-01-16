@@ -1,0 +1,7 @@
+{
+  "name": "FUTEBOL 365",
+  "description": "Uma plataforma moderna e dinâmica de palpites de futebol, previsões e análises táticas, focada em ligas africanas e globais, com ferramentas integradas de IA para geração e edição de imagens.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
